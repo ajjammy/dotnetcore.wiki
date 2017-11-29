@@ -1,0 +1,1 @@
++ `$dotnet --version` ตรวจสอบ version ของ .NET Core
