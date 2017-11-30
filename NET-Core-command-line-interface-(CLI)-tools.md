@@ -8,3 +8,7 @@
    ใน .NET Core 2.x ถูกรวมไปเป็นส่วนหนึ่งของ `$dotnet build` และ `$dotnet run`
 + `$dotnet build` 
 + `$dotnet run`
++ `$dotnet test`
++ `dotnet publish`
+
+  เช่น `dotnet publish --framework netcoreapp1.1 --runtime osx.10.11-x64`
